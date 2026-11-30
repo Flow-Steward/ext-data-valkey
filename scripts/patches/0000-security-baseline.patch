@@ -1,5 +1,5 @@
 diff --git a/go.mod b/go.mod
-index b59bad092f509a3a96270f963fe1862098f38c65..fa0df237743911d8e47a611a6c7483b48f14ea28 100644
+index b59bad092f509a3a96270f963fe1862098f38c65..b597e4a4ab3dbade733249d27fb6aadbbf7044e3 100644
 --- a/go.mod
 +++ b/go.mod
 @@ -1,14 +1,12 @@
@@ -57,7 +57,7 @@ index b59bad092f509a3a96270f963fe1862098f38c65..fa0df237743911d8e47a611a6c7483b4
  	github.com/nakagami/firebirdsql v0.9.23
  	github.com/neo4j/neo4j-go-driver/v6 v6.4.0
 -	github.com/redis/go-redis/v9 v9.23.0
-+	github.com/redis/go-redis/v9 v9.24.0
++	github.com/redis/go-redis/v9 v9.24.1
  	github.com/sijms/go-ora/v3 v3.0.1
  	github.com/snowflakedb/gosnowflake/v2 v2.4.0
  	github.com/spf13/cobra v1.10.2
@@ -306,7 +306,7 @@ index b59bad092f509a3a96270f963fe1862098f38c65..fa0df237743911d8e47a611a6c7483b4
  	gopkg.in/ini.v1 v1.67.0 // indirect
  	modernc.org/libc v1.80.1 // indirect
 diff --git a/go.sum b/go.sum
-index 1f4ac9f2eaa7fe8ba7eca5e7d7aa7cac673df3df..3a9b64693bea3947da7cfe68ea2bed528a643ba6 100644
+index 1f4ac9f2eaa7fe8ba7eca5e7d7aa7cac673df3df..21609443ae0d1586480457a3bb9ec5854bbc74ef 100644
 --- a/go.sum
 +++ b/go.sum
 @@ -1,52 +1,84 @@
@@ -877,8 +877,8 @@ index 1f4ac9f2eaa7fe8ba7eca5e7d7aa7cac673df3df..3a9b64693bea3947da7cfe68ea2bed52
 +github.com/pterm/pterm v0.12.83/go.mod h1:xlgc6bFWyJIMtmLJvGim+L7jhSReilOlOnodeIYe4Tk=
  github.com/redis/go-redis/v9 v9.23.0 h1:/TTVdJa8BRNsybwwGGnmiYktHNlUXtbOQxlWpHBPL3s=
  github.com/redis/go-redis/v9 v9.23.0/go.mod h1:EWP2UUk+XDaI1s5nQB5mablZN6vccXlmBQTyfnF87D0=
-+github.com/redis/go-redis/v9 v9.24.0 h1:X1AnQHWaSfMeggDQm7UFad1YwJmoZxVm5XkaP0kr6nQ=
-+github.com/redis/go-redis/v9 v9.24.0/go.mod h1:ted97kpLnB4S2KJkTkw+7GzRjgkFnU909IIrksu+ut4=
++github.com/redis/go-redis/v9 v9.24.1 h1:WZ9a1QO2mkLFLYyQ1IPFvS4xBuCuZy9eXtIxppdj/Z0=
++github.com/redis/go-redis/v9 v9.24.1/go.mod h1:ted97kpLnB4S2KJkTkw+7GzRjgkFnU909IIrksu+ut4=
  github.com/remyoudompheng/bigfft v0.0.0-20230129092748-24d4a6f8daec h1:W09IVJc94icq4NjY3clb7Lk8O1qJ8BdBEF8z0ibU0rE=
  github.com/remyoudompheng/bigfft v0.0.0-20230129092748-24d4a6f8daec/go.mod h1:qqbHyh8v60DhA7CoWK5oRCqLrMHRGoxYCSS9EjAz6Eo=
  github.com/rogpeppe/go-internal v1.14.1 h1:UQB4HGPB6osV0SQTLymcB4TgvyWu6ZyliaW0tI/otEQ=

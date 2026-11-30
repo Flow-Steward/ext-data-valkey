@@ -4,7 +4,7 @@ sh /out/scripts/install-go-toolchain.sh /out/scripts/go-toolchain-selected.json
 cp -a /upstream /src
 cd /src
 git apply /out/scripts/patches/0000-security-baseline.patch
-printf '%s\n' '2430ca2853a8602f310f8383da5f9704033bd06babafaafbeb9eb15eb9c8c07f  go.mod' 'b8865989ddf3ead57fab5b3fa27cb6562ee7b24f5b7b7a870e21c02aaa70b687  go.sum' | sha256sum -c -
+printf '%s\n' 'c0ce6c17fec6fd14f211e4b0893b4544459625698f29ac464b3d0986bc4b7b22  go.mod' '7475b586db69b015b716ddaf3cc0445f77af39c229b7646a9a8342b15e1f4575  go.sum' | sha256sum -c -
 sha256sum go.mod go.sum > /tmp/fs-module-lock
 export GOFLAGS=-mod=readonly GOTOOLCHAIN=local GOMAXPROCS=2
 test "$(go version | cut -d ' ' -f 3)" = go1.27.4
@@ -13,12 +13,12 @@ git apply /out/scripts/patches/0002-flowsteward-key-value-safety.patch
 # Patch only this build's private Go module cache.
 export GOMODCACHE=/tmp/fs-toolbox-gomod
 fs_redis_dependency=github.com/redis/go-redis/v9
-test "$(go list -m -f '{{.Version}}' "$fs_redis_dependency")" = v9.24.0
+test "$(go list -m -f '{{.Version}}' "$fs_redis_dependency")" = v9.24.1
 go mod download "$fs_redis_dependency"
 fs_redis_driver=$(go list -m -f '{{.Dir}}' "$fs_redis_dependency")
 (
  cd "$fs_redis_driver"
- printf '%s\n' '841ee1e911d8e7f4e776c1b05cc633f302f379cc72bc2b4e46fda75bc7b993ce  internal/proto/reader.go' | sha256sum -c -
+ printf '%s\n' '8e316b1c96788294bf97a600b12223603fcf164631498995c01b7c6f511b7edb  internal/proto/reader.go' | sha256sum -c -
  chmod u+w internal/proto internal/proto/reader.go
  git apply /out/scripts/patches/0003-flowsteward-resp-budget.patch
  GOWORK=off go test -p 1 ./internal/proto -run '^TestFlowSteward' -count=1

@@ -9,7 +9,7 @@
   "patch": "scripts/patches/0002-flowsteward-key-value-safety.patch",
   "driver": {
     "module": "github.com/redis/go-redis/v9",
-    "version": "v9.24.0",
+    "version": "v9.24.1",
     "patch": "scripts/patches/0003-flowsteward-resp-budget.patch"
   },
   "packages": [
@@ -18,7 +18,7 @@
   ],
   "go_image_role": "bootstrap",
   "module_lock": {
-    "go.mod": "2430ca2853a8602f310f8383da5f9704033bd06babafaafbeb9eb15eb9c8c07f",
-    "go.sum": "b8865989ddf3ead57fab5b3fa27cb6562ee7b24f5b7b7a870e21c02aaa70b687"
+    "go.mod": "c0ce6c17fec6fd14f211e4b0893b4544459625698f29ac464b3d0986bc4b7b22",
+    "go.sum": "7475b586db69b015b716ddaf3cc0445f77af39c229b7646a9a8342b15e1f4575"
   }
 }

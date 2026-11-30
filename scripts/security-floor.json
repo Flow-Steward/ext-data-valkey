@@ -75,7 +75,7 @@
     "github.com/microsoft/go-mssqldb": "v1.12.0",
     "github.com/paulmach/orb": "v0.14.0",
     "github.com/pierrec/lz4/v4": "v4.1.34",
-    "github.com/redis/go-redis/v9": "v9.24.0",
+    "github.com/redis/go-redis/v9": "v9.24.1",
     "github.com/shopspring/decimal": "v1.6.0",
     "github.com/snowflakedb/gosnowflake/v2": "v2.4.0",
     "github.com/spf13/pflag": "v1.1.0",

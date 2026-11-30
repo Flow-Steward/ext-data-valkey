@@ -269,7 +269,7 @@ index 0000000..640b4a2
 +	}
 +}
 diff --git a/internal/proto/reader.go b/internal/proto/reader.go
-index e01aabf..3d96fb4 100644
+index 1dae02f..9a8e7be 100644
 --- a/internal/proto/reader.go
 +++ b/internal/proto/reader.go
 @@ -80,8 +80,7 @@ const maxNestingDepth = 1000

@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.16 - 2026-11-30
+
+- Update go-redis to v9.24.1 for both Linux runtime targets and retain Flow Steward's RESP reply limits.
+
 ## 1.1.15 - 2026-11-26
 
 - Update go-redis to v9.24.0 and keep Flow Steward's RESP reply limits when clearing cached read errors.

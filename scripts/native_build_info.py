@@ -169,9 +169,9 @@ def verify_security(root: Path, target: str, provenance: dict) -> None:
         raise ValueError("native connector safety patch is missing or changed")
     driver = {
         "module": "github.com/redis/go-redis/v9",
-        "version": "v9.24.0",
+        "version": "v9.24.1",
         "patch": "scripts/patches/0003-flowsteward-resp-budget.patch",
-        "patch_sha256": "c07d91f269d17ccd84fca132a1bfc60ca42a47fa1464c7ac9fb92f15d2fc80ad",
+        "patch_sha256": "b293cc41ee13df3950b2d55b1275aa26e28de9f12ea936faec27cf6f4c1ae9a5",
     }
     driver_path = root / driver["patch"]
     if (
@@ -239,7 +239,7 @@ def verify_security(root: Path, target: str, provenance: dict) -> None:
     ):
         raise ValueError("native selected compiler metadata is missing or changed")
     baseline = provenance.get("security_baseline", {})
-    digest = "8f75f060eaee4da74d5ec2966584cd8c8c24c332c7b11b9fc0bf0b2ee51eadb7"
+    digest = "548637c247cfac2d70d75a96ab49a319c43b49d600dd3c0a4b9e7ea00f9da017"
     if baseline != {"patch": "scripts/patches/0000-security-baseline.patch", "sha256": digest}:
         raise ValueError("native dependency baseline does not match provenance")
     path = root / baseline["patch"]
