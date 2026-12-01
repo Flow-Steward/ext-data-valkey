@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.17 - 2026-12-01
+
+- Update the Toolbox JWT dependency to v5.4.0 for both Linux runtime targets.
+
 ## 1.1.16 - 2026-11-30
 
 - Update go-redis to v9.24.1 for both Linux runtime targets and retain Flow Steward's RESP reply limits.
