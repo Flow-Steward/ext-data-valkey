@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.18 - 2026-12-02
+
+- Update the Toolbox enterprise certificate proxy dependency to v0.3.26 for both Linux runtime targets.
+
 ## 1.1.17 - 2026-12-01
 
 - Update the Toolbox JWT dependency to v5.4.0 for both Linux runtime targets.
