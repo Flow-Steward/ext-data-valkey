@@ -139,7 +139,7 @@ def verify_security(root: Path, target: str, provenance: dict) -> None:
     }
     if any(entry.get(key) != value for key, value in expected.items()):
         raise ValueError("native build information does not match provenance")
-    if provenance.get("commit") != "24762d91babd43d91afc3daeeece1cb446266c54":
+    if provenance.get("commit") != "e396fc7d4787ac3aaa9b369764d91e4f9241ba9e":
         raise ValueError("native source commit does not match the reviewed baseline")
     if (
         provenance.get("go_image")
@@ -152,8 +152,8 @@ def verify_security(root: Path, target: str, provenance: dict) -> None:
         provenance.get("upstream_commit"),
     ) != (
         "https://github.com/googleapis/mcp-toolbox",
-        "v1.18.0",
-        "24762d91babd43d91afc3daeeece1cb446266c54",
+        "v1.19.0",
+        "e396fc7d4787ac3aaa9b369764d91e4f9241ba9e",
     ):
         raise ValueError("native upstream source identity does not match the reviewed baseline")
     safety_path = root / "scripts/patches/0002-flowsteward-key-value-safety.patch"
@@ -185,7 +185,7 @@ def verify_security(root: Path, target: str, provenance: dict) -> None:
 
     profile = provenance.get("approved_profiles", {})
     profile_path = root / "scripts/patches/0000-approved-prebuilt-profiles.patch"
-    profile_digest = "633a8c494bc01b2f9b8da00306246927b6b89d2ce78bf288269e53e8a60e5f84"
+    profile_digest = "2b6d8c0287eaef32fe1af60751b8afbbe25c52ba45d565aa851ef229c8999ec9"
     if (
         profile
         != {
@@ -239,7 +239,7 @@ def verify_security(root: Path, target: str, provenance: dict) -> None:
     ):
         raise ValueError("native selected compiler metadata is missing or changed")
     baseline = provenance.get("security_baseline", {})
-    digest = "094cd14d47bc0c458ffbed6298af00dd2b8c12f0f91ad9b580053b0cafd71fd4"
+    digest = "4d1e58e4f3d7c951bb933505a3b6b66d0ce066e19ba2c053e39085d112ce9057"
     if baseline != {"patch": "scripts/patches/0000-security-baseline.patch", "sha256": digest}:
         raise ValueError("native dependency baseline does not match provenance")
     path = root / baseline["patch"]

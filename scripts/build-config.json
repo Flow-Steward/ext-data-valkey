@@ -1,11 +1,11 @@
 {
   "source": "https://github.com/googleapis/mcp-toolbox",
-  "upstream_tag": "v1.18.0",
-  "upstream_commit": "24762d91babd43d91afc3daeeece1cb446266c54",
-  "tag": "v1.18.0",
-  "commit": "24762d91babd43d91afc3daeeece1cb446266c54",
+  "upstream_tag": "v1.19.0",
+  "upstream_commit": "e396fc7d4787ac3aaa9b369764d91e4f9241ba9e",
+  "tag": "v1.19.0",
+  "commit": "e396fc7d4787ac3aaa9b369764d91e4f9241ba9e",
   "go_image": "golang:1.27.3-bookworm@sha256:dc0963f32053e4bc451d24d87e3892d42d01021b61f093e98eb95c0352bb84b0",
-  "source_date_epoch": 1795211695,
+  "source_date_epoch": 1796345763,
   "patch": "scripts/patches/0002-flowsteward-key-value-safety.patch",
   "driver": {
     "module": "github.com/redis/go-redis/v9",
@@ -18,7 +18,7 @@
   ],
   "go_image_role": "bootstrap",
   "module_lock": {
-    "go.mod": "9137beeaf80d62eb0fb1ccaf4e5fc9673c13cefab480a7f104ad2c1f691a5971",
-    "go.sum": "760c35917f496cccd9d8ef52dd3f44578207595295571204df0fea856a7a5fc3"
+    "go.mod": "491311bcee6b67c78db5c4754c6518873e6af3d6957f834bbbb49f233d5aaeb6",
+    "go.sum": "5da3f26fbb1d6015ae3db98f16e37feda7257c5b9254e36924ec470e62624e10"
   }
 }
