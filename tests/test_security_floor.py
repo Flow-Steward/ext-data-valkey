@@ -58,7 +58,7 @@ def test_shipped_binary_go_security_floor(target):
 def test_native_dependency_baseline_digest():
     baseline = ROOT / "scripts/patches/0000-security-baseline.patch"
     assert hashlib.sha256(baseline.read_bytes()).hexdigest() == (
-        "094cd14d47bc0c458ffbed6298af00dd2b8c12f0f91ad9b580053b0cafd71fd4"
+        "d340c7e32a524b52919defb3c000b9fc8662338e3fbe7cefb782a2fd6be068d6"
     )
     info = json.loads((ROOT / "toolbox-provenance.json").read_text())
     assert info["security_baseline"]["sha256"] == hashlib.sha256(baseline.read_bytes()).hexdigest()

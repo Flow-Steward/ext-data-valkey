@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.19 - 2026-12-04
+
+- Update Toolbox to v1.19.0 and refresh OpenTelemetry, Cloud SQL Connector, GAX, and Gen AI dependencies for both Linux runtime targets.
+
 ## 1.1.18 - 2026-12-02
 
 - Update the Toolbox enterprise certificate proxy dependency to v0.3.26 for both Linux runtime targets.
