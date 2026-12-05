@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.20 - 2026-12-05
+
+- Update the OpenTelemetry instrumentation and propagators and golang.org/x/crypto to v0.60.0 for both Linux runtime targets.
+
 ## 1.1.19 - 2026-12-04
 
 - Update Toolbox to v1.19.0 and refresh OpenTelemetry, Cloud SQL Connector, GAX, and Gen AI dependencies for both Linux runtime targets.
