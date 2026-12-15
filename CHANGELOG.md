@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.21 - 2026-12-15
+
+- Rebuild both Linux runtime targets with Toolbox v1.20.0, Go 1.27.5, and the refreshed Go dependency lock.
+- Update development PyYAML to 6.0.5.
+
 ## 1.1.20 - 2026-12-05
 
 - Update the OpenTelemetry instrumentation and propagators and golang.org/x/crypto to v0.60.0 for both Linux runtime targets.
