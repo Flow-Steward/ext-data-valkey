@@ -16,4 +16,4 @@ SPEC.loader.exec_module(NATIVE)
 
 def test_google_api_superseded_release_is_rejected():
     with pytest.raises(ValueError, match="below.*(?:security|baseline)|below the security"):
-        NATIVE.check_security_floor("go1.27.4", {"google.golang.org/api": "v0.314.0"}, "")
+        NATIVE.check_security_floor("go1.27.5", {"google.golang.org/api": "v0.314.0"}, "")
