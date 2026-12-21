@@ -4,7 +4,7 @@ sh /out/scripts/install-go-toolchain.sh /out/scripts/go-toolchain-selected.json
 cp -a /upstream /src
 cd /src
 git apply /out/scripts/patches/0000-security-baseline.patch
-printf '%s\n' '43e0c870d69d993b8e0e17008a564c50c1941fda70717fc57a36a0d3fc9ed2a6  go.mod' '84f70506b8202388f744c53badf56ec685fba69d9de271f28f7fb85da4d0db25  go.sum' | sha256sum -c -
+printf '%s\n' '39a70794e954bd38f79f2ef9710cc91c9199fa41c2973e92eaee714ebfc664a7  go.mod' 'b5eac605406823662b2e039d337e75c7439c65e13243fd4fdd3a69c9c1014ba4  go.sum' | sha256sum -c -
 sha256sum go.mod go.sum > /tmp/fs-module-lock
 export GOFLAGS=-mod=readonly GOTOOLCHAIN=local GOMAXPROCS=2
 test "$(go version | cut -d ' ' -f 3)" = go1.27.5
@@ -33,11 +33,11 @@ IMPORTS
 # Literal registrations: no prompts/resources or unapproved database tools.
 test "$(grep -c 'internal/' cmd/internal/imports.go)" = 2
 go test -p 1 ./internal/sources/redis ./internal/tools/redis/... -count=1
-export SOURCE_DATE_EPOCH=1796965535
+export SOURCE_DATE_EPOCH=1797561391
 for target in linux-amd64 linux-arm64; do
  arch=${target#linux-}
  mkdir -p /out/bin/$target
- CGO_ENABLED=0 GOOS=linux GOARCH=$arch go build -p 1 -trimpath -buildvcs=false -ldflags "-s -w -buildid= -X github.com/googleapis/mcp-toolbox/cmd.buildType=flowsteward.redis-valkey -X github.com/googleapis/mcp-toolbox/cmd.commitSha=a06773c5df4df550eec0bc52e43f3d336a70c5b5" -o /out/bin/$target/toolbox .
+ CGO_ENABLED=0 GOOS=linux GOARCH=$arch go build -p 1 -trimpath -buildvcs=false -ldflags "-s -w -buildid= -X github.com/googleapis/mcp-toolbox/cmd.buildType=flowsteward.redis-valkey -X github.com/googleapis/mcp-toolbox/cmd.commitSha=546b0a379687e9128fd5016205992b290969e7cf" -o /out/bin/$target/toolbox .
  chmod 0755 /out/bin/$target/toolbox
  echo "[PASS] $target $(stat -c %s /out/bin/$target/toolbox) bytes"
 done
