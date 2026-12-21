@@ -1,9 +1,9 @@
 #!/bin/sh
-# Reviewed Toolbox v1.20.0, fixed module graph, official Go 1.27.5 and connector-only registrations.
+# Reviewed Toolbox v1.21.0, fixed module graph, official Go 1.27.5 and connector-only registrations.
 set -eu
 ROOT=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
 BOOTSTRAP_IMAGE=golang:1.27.3-bookworm@sha256:dc0963f32053e4bc451d24d87e3892d42d01021b61f093e98eb95c0352bb84b0
-TOOLBOX_COMMIT=a06773c5df4df550eec0bc52e43f3d336a70c5b5
+TOOLBOX_COMMIT=546b0a379687e9128fd5016205992b290969e7cf
 SOURCE=${TOOLBOX_SOURCE:-${FS_TOOLBOX_SOURCE_DIR:-}}
 OWNED_SOURCE=
 cleanup() { if [ -n "$OWNED_SOURCE" ]; then rm -rf -- "$OWNED_SOURCE"; fi; }
@@ -20,7 +20,7 @@ fi
 SOURCE=$(CDPATH= cd -- "$SOURCE" && pwd)
 test "$(git -C "$SOURCE" rev-parse HEAD)" = "$TOOLBOX_COMMIT"
 test -z "$(git -C "$SOURCE" status --porcelain --untracked-files=all --ignored)"
-docker run --rm --name "fs-toolbox-valkey-$$" --label flow-steward.build=toolbox-v1.20.0 --cpus 2 --memory 4g \
+docker run --rm --name "fs-toolbox-valkey-$$" --label flow-steward.build=toolbox-v1.21.0 --cpus 2 --memory 4g \
  -v "$SOURCE:/upstream:ro" -v "$ROOT:/out" \
  "$BOOTSTRAP_IMAGE" sh /out/scripts/build_inside.sh
 python3 "$ROOT/scripts/provenance.py"

@@ -7,7 +7,7 @@ import struct
 from pathlib import Path
 
 EXTENSION = Path(__file__).resolve().parents[1]
-COMMIT = "a06773c5df4df550eec0bc52e43f3d336a70c5b5"
+COMMIT = "546b0a379687e9128fd5016205992b290969e7cf"
 IMAGE = (
     "golang:1.27.3-bookworm@sha256:dc0963f32053e4bc451d24d87e3892d42d01021b61f093e98eb95c0352bb84b0"
 )
@@ -46,7 +46,7 @@ def test_native_patch_disables_retries_and_preserves_nil_and_errors():
 def test_packaged_native_binaries_match_provenance():
     provenance = json.loads((EXTENSION / "toolbox-provenance.json").read_text())
     assert provenance["commit"] == COMMIT
-    assert provenance["tag"] == "v1.20.0"
+    assert provenance["tag"] == "v1.21.0"
     assert provenance["go_image"] == IMAGE
     assert provenance["packages"] == [
         "github.com/googleapis/mcp-toolbox/internal/sources/redis",

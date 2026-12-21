@@ -139,7 +139,7 @@ def verify_security(root: Path, target: str, provenance: dict) -> None:
     }
     if any(entry.get(key) != value for key, value in expected.items()):
         raise ValueError("native build information does not match provenance")
-    if provenance.get("commit") != "a06773c5df4df550eec0bc52e43f3d336a70c5b5":
+    if provenance.get("commit") != "546b0a379687e9128fd5016205992b290969e7cf":
         raise ValueError("native source commit does not match the reviewed baseline")
     if (
         provenance.get("go_image")
@@ -152,8 +152,8 @@ def verify_security(root: Path, target: str, provenance: dict) -> None:
         provenance.get("upstream_commit"),
     ) != (
         "https://github.com/googleapis/mcp-toolbox",
-        "v1.20.0",
-        "a06773c5df4df550eec0bc52e43f3d336a70c5b5",
+        "v1.21.0",
+        "546b0a379687e9128fd5016205992b290969e7cf",
     ):
         raise ValueError("native upstream source identity does not match the reviewed baseline")
     safety_path = root / "scripts/patches/0002-flowsteward-key-value-safety.patch"
@@ -239,7 +239,7 @@ def verify_security(root: Path, target: str, provenance: dict) -> None:
     ):
         raise ValueError("native selected compiler metadata is missing or changed")
     baseline = provenance.get("security_baseline", {})
-    digest = "e594773535d9dbdaa1c30de20cde7bbdb1612b4bd4229e174dc781089a361f56"
+    digest = "22cddac9df52304b7fc9ac1ccaa283253b52ab21383f723508aabf0bf7c1f6a3"
     if baseline != {"patch": "scripts/patches/0000-security-baseline.patch", "sha256": digest}:
         raise ValueError("native dependency baseline does not match provenance")
     path = root / baseline["patch"]

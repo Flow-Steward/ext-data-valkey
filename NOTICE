@@ -1,8 +1,8 @@
 Flow Steward Valkey extension
 Copyright 2026 Flow Steward contributors
 
-This extension packages a modified Google MCP Toolbox for Databases v1.20.0,
-commit a06773c5df4df550eec0bc52e43f3d336a70c5b5.
+This extension packages a modified Google MCP Toolbox for Databases v1.21.0,
+commit 546b0a379687e9128fd5016205992b290969e7cf.
 Copyright Google LLC; licensed under Apache-2.0 (included in LICENSE).
 Source: https://github.com/googleapis/mcp-toolbox
 
